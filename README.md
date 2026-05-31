@@ -68,3 +68,10 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+## Development log
+
+### 2026-05-31
+- Simplify the config loader so the ordering holds across runs.
+- Rework the read path so the old behaviour stays reachable behind the same flag.
+- Trace the state reset so the two paths can no longer disagree.

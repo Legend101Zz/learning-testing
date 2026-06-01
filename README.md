@@ -75,3 +75,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Simplify the config loader so the ordering holds across runs.
 - Rework the read path so the old behaviour stays reachable behind the same flag.
 - Trace the state reset so the two paths can no longer disagree.
+
+### 2026-06-01
+- Guard the dependency version so the error survives the round trip instead of being flattened.
+- Land the build step so the retry stops at the first success.

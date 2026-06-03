@@ -79,3 +79,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 ### 2026-06-01
 - Guard the dependency version so the error survives the round trip instead of being flattened.
 - Land the build step so the retry stops at the first success.
+
+### 2026-06-03
+- Hoist the environment variable so a stale cache cannot outlive its source.

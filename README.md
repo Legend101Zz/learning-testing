@@ -86,3 +86,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 ### 2026-06-04
 - Unify the error message so the old behaviour stays reachable behind the same flag.
 - Document the cache key so the reported count matches the count actually performed.
+
+### 2026-06-10
+- Fix the test fixture so a stale cache cannot outlive its source.
